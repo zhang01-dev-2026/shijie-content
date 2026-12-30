@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "title": "拾阶英语 · 河南专升本公共英语资料库",
+  "items": [
+    {"id": "error-correction", "title": "短文改错：十大高频错误类型（20 分）", "category": "skill", "file": "error-correction.md"},
+    {"id": "reading", "title": "阅读理解：题干定位四步法（40 分）", "category": "skill", "file": "reading.md"},
+    {"id": "cloze", "title": "完形填空：通读、判性、复现（20 分）", "category": "skill", "file": "cloze.md"},
+    {"id": "word-bank", "title": "选词填空：先标词性再填词（15 分）", "category": "skill", "file": "word-bank.md"},
+    {"id": "translation", "title": "汉译英：拆句与五类基本句型（15 分）", "category": "skill", "file": "translation.md"},
+    {"id": "true-false", "title": "判断正误：命题六大陷阱（10 分）", "category": "skill", "file": "true-false.md"},
+    {"id": "translation-choice", "title": "英译汉选择：四类干扰项排除法（10 分）", "category": "skill", "file": "translation-choice.md"},
+    {"id": "grammar-verbs", "title": "时态、语态与非谓语动词", "category": "grammar", "file": "grammar-verbs.md"},
+    {"id": "grammar-clauses", "title": "从句、虚拟语气与主谓一致", "category": "grammar", "file": "grammar-clauses.md"},
+    {"id": "writing-letter", "title": "书信类作文：三段模板 + 范文", "category": "writing", "file": "writing-letter.md"},
+    {"id": "writing-argument", "title": "观点论证类作文：模板 + 范文", "category": "writing", "file": "writing-argument.md"}
+  ]
+}
