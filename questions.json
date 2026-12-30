@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-30",
   "title": "拾阶英语 · 河南专升本公共英语在线题库（自编模拟题）",
   "questions": [
@@ -217,7 +217,7 @@
       "id": "read-03",
       "type": "reading",
       "chapter": "阅读理解",
-      "difficulty": 2,
+      "difficulty": 3,
       "word": "advise",
       "stem": "What does the leader of the study advise students to do?",
       "options": [
@@ -227,7 +227,7 @@
         "Sleep in the morning."
       ],
       "answer": "C",
-      "analysis": "倒数第三句：学生不应靠喝咖啡抗困，而应该制定简单的学习计划并按步骤执行。",
+      "analysis": "【更新测试】倒数第三句：学生不应靠喝咖啡抗困，而应该制定简单的学习计划并按步骤执行。",
       "passage": "Many students believe that the best way to prepare for an exam is to stay up late. A study of 600 middle school students, however, suggests something different. The researchers found that students who slept for at least seven hours each night remembered more new words than those who stayed up until midnight. Sleep, they say, helps the brain put new information in order. In the morning, a short walk and a good breakfast also make the brain ready for the day. The leader of the study pointed out that students should not drink coffee to fight tiredness. Instead, they should make a simple plan for their study and follow it step by step. A regular habit is worth more than a long night before the exam, she said."
     },
     {
@@ -579,20 +579,20 @@
       "analysis": "主句用现在完成时，后面接时间点是「since + 过去时间点」；for 后接时间段（如 for five years）。"
     },
     {
-      "id": "wb-05",
-      "type": "word_bank",
-      "chapter": "选词填空",
-      "difficulty": 1,
-      "word": "encourage",
-      "stem": "My mother always ______ me to study hard.",
+      "id": "single-12",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "success",
+      "stem": "Hard work is the key to ______.",
       "options": [
-        "encourages",
-        "encourage",
-        "encouraging",
-        "to encourage"
+        "success",
+        "succeed",
+        "successful",
+        "successfully"
       ],
       "answer": "A",
-      "analysis": "主语 My mother 第三人称单数，一般现在时谓语加 -s：encourages；encourage sb to do sth 鼓励某人做某事。"
+      "analysis": "the key to 中的 to 是介词，后接名词；success 为名词「成功」。"
     }
   ]
 }
