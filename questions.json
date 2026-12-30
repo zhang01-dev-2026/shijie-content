@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-30",
   "title": "拾阶英语 · 河南专升本公共英语在线题库（自编模拟题）",
   "questions": [
@@ -593,6 +593,1731 @@
       ],
       "answer": "A",
       "analysis": "主语 My mother 第三人称单数，一般现在时谓语加 -s：encourages；encourage sb to do sth 鼓励某人做某事。"
+    },
+    {
+      "id": "single-12",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "mistake",
+      "stem": "I'm sorry I took your umbrella ______ mistake.",
+      "options": [
+        "by",
+        "in",
+        "on",
+        "with"
+      ],
+      "answer": "A",
+      "analysis": "by mistake 是固定搭配，意为「无意中、误」。in / on / with 都不构成这种搭配。"
+    },
+    {
+      "id": "single-13",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "music",
+      "stem": "Could you ______ the music a little? The baby is sleeping.",
+      "options": [
+        "turn down",
+        "turn up",
+        "turn on",
+        "turn off"
+      ],
+      "answer": "A",
+      "analysis": "turn down 调小（音量）；turn up 调大；turn on 打开；turn off 关掉。宝宝在睡觉，应该把音乐调小。"
+    },
+    {
+      "id": "single-14",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "improve",
+      "stem": "If you want to ______ your spoken English, you should speak more.",
+      "options": [
+        "improve",
+        "invent",
+        "invite",
+        "imagine"
+      ],
+      "answer": "A",
+      "analysis": "improve 提高、改善，improve your spoken English 提高英语口语；invent 发明、invite 邀请、imagine 想象。"
+    },
+    {
+      "id": "single-15",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "prevent",
+      "stem": "We should ______ people from cutting down the trees.",
+      "options": [
+        "prevent",
+        "protect",
+        "provide",
+        "present"
+      ],
+      "answer": "A",
+      "analysis": "prevent sb from doing sth 阻止某人做某事；protect 常用于 protect...from「保护……免受」，语义不合「cutting down the trees」；provide 是 supply；present 呈现、赠送。"
+    },
+    {
+      "id": "single-16",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "computer",
+      "stem": "— How long have you ______ the computer? — For two years.",
+      "options": [
+        "bought",
+        "had",
+        "borrowed",
+        "lent"
+      ],
+      "answer": "B",
+      "analysis": "buy、borrow、lend 都是短暂性动词，不能与 for + 时间段连用；「拥有、买下并一直用」要用持续性动词 have，完成时用 had。"
+    },
+    {
+      "id": "single-17",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "rain",
+      "stem": "The sports meeting was ______ because of the heavy rain.",
+      "options": [
+        "put off",
+        "put on",
+        "put up",
+        "put away"
+      ],
+      "answer": "A",
+      "analysis": "put off 推迟；put on 穿上、上演；put up 张贴、举起、搭建；put away 收起来。大雨导致运动会「被推迟」。"
+    },
+    {
+      "id": "single-18",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "help",
+      "stem": "It's ______ to ask the teacher for help when you have problems.",
+      "options": [
+        "useless",
+        "impossible",
+        "necessary",
+        "funny"
+      ],
+      "answer": "C",
+      "analysis": "It is + 形容词 + to do sth。遇到问题向老师求助是「有必要的」necessary；useless 毫无用处、impossible 不可能、funny 滑稽，均不合常理。"
+    },
+    {
+      "id": "single-19",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "aunt",
+      "stem": "My aunt has lived in Shanghai ______ 2010.",
+      "options": [
+        "since",
+        "for",
+        "in",
+        "from"
+      ],
+      "answer": "A",
+      "analysis": "主句是现在完成时，后面接的是时间点 2010，用 since + 过去时间点；for 要接时间段（如 for five years）；in / from 不与现在完成时搭配表「一直」。"
+    },
+    {
+      "id": "single-20",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "cake",
+      "stem": "The birthday cake ______ by my sister yesterday.",
+      "options": [
+        "was made",
+        "is making",
+        "made",
+        "has made"
+      ],
+      "answer": "A",
+      "analysis": "cake 是「被做」的，句子用被动语态；yesterday 是过去时间，用一般过去时的被动式 was made。"
+    },
+    {
+      "id": "single-21",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "class",
+      "stem": "Tom is the ______ student in his class.",
+      "options": [
+        "taller",
+        "tallest",
+        "tall",
+        "more tall"
+      ],
+      "answer": "B",
+      "analysis": "in his class 表示三者以上的比较范围，且有 the，用最高级 tallest；taller 是比较级，more tall 结构错误。"
+    },
+    {
+      "id": "single-22",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "invite",
+      "stem": "I'd like to ______ you to my birthday party.",
+      "options": [
+        "invite",
+        "expect",
+        "hope",
+        "wait"
+      ],
+      "answer": "A",
+      "analysis": "invite sb to a party 邀请某人参加聚会；expect 期待（expect sb to do）、hope 不能接 sb to do、wait 要加 for。"
+    },
+    {
+      "id": "single-23",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "forget",
+      "stem": "Don't ______ to turn off the lights when you leave the classroom.",
+      "options": [
+        "forget",
+        "remember",
+        "leave",
+        "let"
+      ],
+      "answer": "A",
+      "analysis": "祈使句 Don't... 提示提醒别人「别忘了」：forget to do sth 忘记要做某事；remember to do 记得要做，与 Don't 连用语义相反。"
+    },
+    {
+      "id": "single-24",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "weather",
+      "stem": "We didn't go to the park ______ the bad weather.",
+      "options": [
+        "because of",
+        "because",
+        "so",
+        "but"
+      ],
+      "answer": "A",
+      "analysis": "the bad weather 是名词短语，前面用介词短语 because of；because 后面要接句子（because the weather was bad）。"
+    },
+    {
+      "id": "single-25",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "hall",
+      "stem": "The teacher told us ______ in the hall.",
+      "options": [
+        "not to run",
+        "don't run",
+        "not run",
+        "not running"
+      ],
+      "answer": "A",
+      "analysis": "tell sb (not) to do sth 告诉某人（不要）做某事，不定式的否定式是在 to 前加 not。"
+    },
+    {
+      "id": "single-26",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "answer",
+      "stem": "Neither of the two answers ______ right.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "answer": "A",
+      "analysis": "neither of + 复数名词作主语时，谓语动词通常用单数，且句子陈述一般事实用一般现在时，所以用 is。"
+    },
+    {
+      "id": "single-27",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "term",
+      "stem": "By the end of last term, we ______ over 2,000 English words.",
+      "options": [
+        "learned",
+        "have learned",
+        "had learned",
+        "will learn"
+      ],
+      "answer": "C",
+      "analysis": "By the end of last term 是「到上学期末为止」，表示「过去的过去」，用过去完成时 had learned。"
+    },
+    {
+      "id": "single-28",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "hair",
+      "stem": "The girl ______ hair is very long is my cousin.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "answer": "B",
+      "analysis": "从句中 hair 与先行词 the girl 是所属关系（女孩的头发），用关系代词 whose 作定语；who / whom 不能修饰名词。"
+    },
+    {
+      "id": "single-29",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "library",
+      "stem": "It was in the library ______ I met my old friend.",
+      "options": [
+        "that",
+        "which",
+        "where",
+        "when"
+      ],
+      "answer": "A",
+      "analysis": "这是强调句 It was + 被强调部分（in the library）+ that + 其他；强调句不能用 where / when / which。"
+    },
+    {
+      "id": "single-30",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 3,
+      "word": "door",
+      "stem": "______ hard he tried, he could not open the door.",
+      "options": [
+        "However",
+        "Whatever",
+        "Whenever",
+        "Wherever"
+      ],
+      "answer": "A",
+      "analysis": "however + 形容词/副词 + 主语 + 谓语，表示「无论多么……」；however hard he tried 无论他多用力。whatever 后接名词或从句，不修饰副词 hard。"
+    },
+    {
+      "id": "single-31",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "early",
+      "stem": "John is used to ______ up early.",
+      "options": [
+        "getting",
+        "get",
+        "got",
+        "gets"
+      ],
+      "answer": "A",
+      "analysis": "be used to doing sth 习惯于做某事，to 是介词，后接动名词 getting；be used to do 是「被用来做」，语义不对。"
+    },
+    {
+      "id": "single-32",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "brother",
+      "stem": "He speaks English ______ than his brother.",
+      "options": [
+        "more fluent",
+        "more fluently",
+        "fluently",
+        "fluent"
+      ],
+      "answer": "B",
+      "analysis": "修饰动词 speaks 要用副词 fluently，且句中有 than，用比较级 more fluently；fluent 是形容词，不能修饰动词。"
+    },
+    {
+      "id": "single-33",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "book",
+      "stem": "The book is ______ interesting that I read it in one day.",
+      "options": [
+        "so",
+        "such",
+        "too",
+        "very"
+      ],
+      "answer": "A",
+      "analysis": "so + 形容词 + that 从句（如此……以致于）；such 后接名词（such an interesting book）；too...to 不与 that 从句连用。"
+    },
+    {
+      "id": "single-34",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "work",
+      "stem": "— Must I finish the work today? — No, you ______.",
+      "options": [
+        "needn't",
+        "mustn't",
+        "can't",
+        "shouldn't"
+      ],
+      "answer": "A",
+      "analysis": "Must I...? 的否定回答用 needn't 或 don't have to「不必」；mustn't 是「禁止」，can't 是「不能」，语气都不对。"
+    },
+    {
+      "id": "single-35",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "allow",
+      "stem": "My parents don't ______ me to stay out late at night.",
+      "options": [
+        "allow",
+        "let",
+        "have",
+        "make"
+      ],
+      "answer": "A",
+      "analysis": "allow sb to do sth 允许某人做某事；let / have / make sb do sth 后接不带 to 的不定式，不能接 to stay。"
+    },
+    {
+      "id": "single-36",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "train",
+      "stem": "The train ______ we took was very crowded.",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "answer": "A",
+      "analysis": "先行词 the train 是物，从句中作 took 的宾语，用关系代词 which；who 指人，what 不能引导定语从句，where 是关系副词。"
+    },
+    {
+      "id": "single-37",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "film",
+      "stem": "She said she ______ the film before.",
+      "options": [
+        "had seen",
+        "has seen",
+        "saw",
+        "sees"
+      ],
+      "answer": "A",
+      "analysis": "主句谓语 said 是过去时，宾语从句表示更早发生的动作（before 提示在此之前已看过），用过去完成时 had seen。"
+    },
+    {
+      "id": "single-38",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "wait",
+      "stem": "We'll wait here ______ you come back.",
+      "options": [
+        "until",
+        "since",
+        "after",
+        "while"
+      ],
+      "answer": "A",
+      "analysis": "wait until... 一直等到……；主句用一般将来时，时间状语从句用一般现在时表示将来（主将从现）。"
+    },
+    {
+      "id": "single-39",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "home",
+      "stem": "It's raining hard. We'd better ______ at home.",
+      "options": [
+        "stay",
+        "to stay",
+        "staying",
+        "stayed"
+      ],
+      "answer": "A",
+      "analysis": "had better do sth 最好做某事，后接动词原形，否定式是 had better not do。"
+    },
+    {
+      "id": "single-40",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "car",
+      "stem": "Mr. Green often ______ his car to work.",
+      "options": [
+        "drives",
+        "ride",
+        "drive",
+        "riding"
+      ],
+      "answer": "A",
+      "analysis": "主语 Mr. Green 是第三人称单数，often 表一般现在时，谓语用 drives；drive one's car to work 开车上班。"
+    },
+    {
+      "id": "single-41",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "born",
+      "stem": "— When ______ you born? — In 2008.",
+      "options": [
+        "were",
+        "did",
+        "have",
+        "are"
+      ],
+      "answer": "A",
+      "analysis": "be born 是被动结构「出生」，时间状语 In 2008 是过去时间，用一般过去时，you 搭配 were。"
+    },
+    {
+      "id": "read-06",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "library",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        "A new public library in the town.",
+        "How to get a library card.",
+        "The history of the post office.",
+        "A free English corner in a middle school."
+      ],
+      "answer": "A",
+      "analysis": "全文介绍镇上刚开放的公共图书馆：位置、各楼层功能、借书规则、开放时间和周末英语角，主旨是介绍这家新图书馆。",
+      "passage": "Last month a new public library opened in our town. It is next to the post office and has three floors. On the first floor, there are books for children and a small room for parents with babies. On the second floor, you can find novels, magazines and newspapers. The third floor is a quiet study room with free Wi-Fi. Anyone with a library card can borrow up to five books for three weeks. If you cannot find the book you want, you may ask a librarian to order it for you. The library is open from 9 a.m. to 8 p.m. from Tuesday to Sunday, and it is closed on Monday. On Saturday mornings, there is a free English corner for middle school students."
+    },
+    {
+      "id": "read-07",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "town",
+      "stem": "Where is the new library?",
+      "options": [
+        "Next to the post office.",
+        "In the middle of a park.",
+        "On the third floor of a school.",
+        "Behind the town hall."
+      ],
+      "answer": "A",
+      "analysis": "第一段第二句 It is next to the post office 说明新图书馆紧挨着邮局。",
+      "passage": "Last month a new public library opened in our town. It is next to the post office and has three floors. On the first floor, there are books for children and a small room for parents with babies. On the second floor, you can find novels, magazines and newspapers. The third floor is a quiet study room with free Wi-Fi. Anyone with a library card can borrow up to five books for three weeks. If you cannot find the book you want, you may ask a librarian to order it for you. The library is open from 9 a.m. to 8 p.m. from Tuesday to Sunday, and it is closed on Monday. On Saturday mornings, there is a free English corner for middle school students."
+    },
+    {
+      "id": "read-08",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "borrow",
+      "stem": "How many books can a reader borrow at a time?",
+      "options": [
+        "Three.",
+        "Five.",
+        "Eight.",
+        "Ten."
+      ],
+      "answer": "B",
+      "analysis": "第四句 Anyone with a library card can borrow up to five books 说明一次最多借五本。",
+      "passage": "Last month a new public library opened in our town. It is next to the post office and has three floors. On the first floor, there are books for children and a small room for parents with babies. On the second floor, you can find novels, magazines and newspapers. The third floor is a quiet study room with free Wi-Fi. Anyone with a library card can borrow up to five books for three weeks. If you cannot find the book you want, you may ask a librarian to order it for you. The library is open from 9 a.m. to 8 p.m. from Tuesday to Sunday, and it is closed on Monday. On Saturday mornings, there is a free English corner for middle school students."
+    },
+    {
+      "id": "read-09",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "close",
+      "stem": "On which day is the library closed?",
+      "options": [
+        "Monday.",
+        "Tuesday.",
+        "Saturday.",
+        "Sunday."
+      ],
+      "answer": "A",
+      "analysis": "最后一段说 open from Tuesday to Sunday, and it is closed on Monday，即周一闭馆。",
+      "passage": "Last month a new public library opened in our town. It is next to the post office and has three floors. On the first floor, there are books for children and a small room for parents with babies. On the second floor, you can find novels, magazines and newspapers. The third floor is a quiet study room with free Wi-Fi. Anyone with a library card can borrow up to five books for three weeks. If you cannot find the book you want, you may ask a librarian to order it for you. The library is open from 9 a.m. to 8 p.m. from Tuesday to Sunday, and it is closed on Monday. On Saturday mornings, there is a free English corner for middle school students."
+    },
+    {
+      "id": "read-10",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "student",
+      "stem": "What can middle school students do on Saturday mornings?",
+      "options": [
+        "Borrow five books for free.",
+        "Join a free English corner.",
+        "Meet a famous writer.",
+        "Study in a room for babies."
+      ],
+      "answer": "B",
+      "analysis": "末句 On Saturday mornings, there is a free English corner for middle school students 说明周六上午有免费英语角。",
+      "passage": "Last month a new public library opened in our town. It is next to the post office and has three floors. On the first floor, there are books for children and a small room for parents with babies. On the second floor, you can find novels, magazines and newspapers. The third floor is a quiet study room with free Wi-Fi. Anyone with a library card can borrow up to five books for three weeks. If you cannot find the book you want, you may ask a librarian to order it for you. The library is open from 9 a.m. to 8 p.m. from Tuesday to Sunday, and it is closed on Monday. On Saturday mornings, there is a free English corner for middle school students."
+    },
+    {
+      "id": "read-11",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "letter",
+      "stem": "Why does Li Hua write the letter?",
+      "options": [
+        "To tell Jenny something about his city.",
+        "To ask Jenny for some money.",
+        "To say sorry to Jenny.",
+        "To tell Jenny that he is coming to China."
+      ],
+      "answer": "A",
+      "analysis": "第一段 I am writing to tell you something about my city 直接说明写信目的是介绍自己的城市。",
+      "passage": "Dear Jenny, I am glad to hear that you will come to China next month. I am writing to tell you something about my city. My city is famous for its noodles. You can find small restaurants on almost every street. In summer it is very hot, so people often go out in the evening. There is a big square near my home. Every evening, old people dance there and children play games. It is my favourite place. On the first Sunday after you arrive, I will take you to the history museum. It is free and opens at nine in the morning. Remember to bring your passport, because you need it to get a free ticket. I am looking forward to seeing you. Yours, Li Hua"
+    },
+    {
+      "id": "read-12",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "noodle",
+      "stem": "What is Li Hua's city famous for?",
+      "options": [
+        "Its noodles.",
+        "Its tea.",
+        "Its museums.",
+        "Its squares."
+      ],
+      "answer": "A",
+      "analysis": "第二段 My city is famous for its noodles 说明这座城市以面条闻名。",
+      "passage": "Dear Jenny, I am glad to hear that you will come to China next month. I am writing to tell you something about my city. My city is famous for its noodles. You can find small restaurants on almost every street. In summer it is very hot, so people often go out in the evening. There is a big square near my home. Every evening, old people dance there and children play games. It is my favourite place. On the first Sunday after you arrive, I will take you to the history museum. It is free and opens at nine in the morning. Remember to bring your passport, because you need it to get a free ticket. I am looking forward to seeing you. Yours, Li Hua"
+    },
+    {
+      "id": "read-13",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "summer",
+      "stem": "When do people often go out in summer?",
+      "options": [
+        "In the morning.",
+        "At noon.",
+        "In the evening.",
+        "At midnight."
+      ],
+      "answer": "C",
+      "analysis": "第三段 In summer it is very hot, so people often go out in the evening 说明夏天人们常在傍晚出门。",
+      "passage": "Dear Jenny, I am glad to hear that you will come to China next month. I am writing to tell you something about my city. My city is famous for its noodles. You can find small restaurants on almost every street. In summer it is very hot, so people often go out in the evening. There is a big square near my home. Every evening, old people dance there and children play games. It is my favourite place. On the first Sunday after you arrive, I will take you to the history museum. It is free and opens at nine in the morning. Remember to bring your passport, because you need it to get a free ticket. I am looking forward to seeing you. Yours, Li Hua"
+    },
+    {
+      "id": "read-14",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "museum",
+      "stem": "How much is the ticket to the history museum?",
+      "options": [
+        "0 yuan: it is free.",
+        "10 yuan.",
+        "20 yuan.",
+        "50 yuan."
+      ],
+      "answer": "A",
+      "analysis": "第六段 It is free and opens at nine in the morning 说明博物馆免费开放。",
+      "passage": "Dear Jenny, I am glad to hear that you will come to China next month. I am writing to tell you something about my city. My city is famous for its noodles. You can find small restaurants on almost every street. In summer it is very hot, so people often go out in the evening. There is a big square near my home. Every evening, old people dance there and children play games. It is my favourite place. On the first Sunday after you arrive, I will take you to the history museum. It is free and opens at nine in the morning. Remember to bring your passport, because you need it to get a free ticket. I am looking forward to seeing you. Yours, Li Hua"
+    },
+    {
+      "id": "read-15",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "passport",
+      "stem": "Why must Jenny bring her passport?",
+      "options": [
+        "Because she will take a plane.",
+        "Because she needs to show it to get a free ticket.",
+        "Because the museum is in another city.",
+        "Because Li Hua wants to see it."
+      ],
+      "answer": "B",
+      "analysis": "倒数第二句 Remember to bring your passport, because you need it to get a free ticket 说明带护照是为了换免费门票。",
+      "passage": "Dear Jenny, I am glad to hear that you will come to China next month. I am writing to tell you something about my city. My city is famous for its noodles. You can find small restaurants on almost every street. In summer it is very hot, so people often go out in the evening. There is a big square near my home. Every evening, old people dance there and children play games. It is my favourite place. On the first Sunday after you arrive, I will take you to the history museum. It is free and opens at nine in the morning. Remember to bring your passport, because you need it to get a free ticket. I am looking forward to seeing you. Yours, Li Hua"
+    },
+    {
+      "id": "read-16",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "exercise",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        "Exercise is good for both the body and the mind.",
+        "Only gym sports can keep people healthy.",
+        "Workers should have a longer lunch break.",
+        "Cleaning the house is a waste of time."
+      ],
+      "answer": "A",
+      "analysis": "首段提出运动不仅对身体好，也对大脑和心理有好处，下文用研究、专家解释和日常建议支撑这一观点。",
+      "passage": "Many people think that exercise is only good for the body. In fact, it is also good for the mind. A study of 1,000 workers showed that those who walked for 30 minutes at lunch felt happier and worked better in the afternoon. Experts say that exercise sends more oxygen to the brain, which helps people think more clearly. But you do not need to go to the gym every day. Walking, cycling or even cleaning the house can be helpful. The most important thing is to make exercise a part of your daily life, such as taking the stairs instead of the lift. Start with a short walk today, and you will feel the difference soon."
+    },
+    {
+      "id": "read-17",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "worker",
+      "stem": "What did the study of 1,000 workers show?",
+      "options": [
+        "Walking at lunch made them happier and work better.",
+        "Workers who slept less worked better.",
+        "Gym sports are better than walking.",
+        "Cleaning the house sends oxygen to the brain."
+      ],
+      "answer": "A",
+      "analysis": "第二句 showed that those who walked for 30 minutes at lunch felt happier and worked better in the afternoon。",
+      "passage": "Many people think that exercise is only good for the body. In fact, it is also good for the mind. A study of 1,000 workers showed that those who walked for 30 minutes at lunch felt happier and worked better in the afternoon. Experts say that exercise sends more oxygen to the brain, which helps people think more clearly. But you do not need to go to the gym every day. Walking, cycling or even cleaning the house can be helpful. The most important thing is to make exercise a part of your daily life, such as taking the stairs instead of the lift. Start with a short walk today, and you will feel the difference soon."
+    },
+    {
+      "id": "read-18",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "expert",
+      "stem": "According to experts, how does exercise help the brain?",
+      "options": [
+        "It sends more oxygen to the brain.",
+        "It makes the brain smaller.",
+        "It stops people from thinking.",
+        "It gives the brain more water."
+      ],
+      "answer": "A",
+      "analysis": "第三句 Experts say that exercise sends more oxygen to the brain, which helps people think more clearly。",
+      "passage": "Many people think that exercise is only good for the body. In fact, it is also good for the mind. A study of 1,000 workers showed that those who walked for 30 minutes at lunch felt happier and worked better in the afternoon. Experts say that exercise sends more oxygen to the brain, which helps people think more clearly. But you do not need to go to the gym every day. Walking, cycling or even cleaning the house can be helpful. The most important thing is to make exercise a part of your daily life, such as taking the stairs instead of the lift. Start with a short walk today, and you will feel the difference soon."
+    },
+    {
+      "id": "read-19",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 3,
+      "word": "mind",
+      "stem": "What does the word \"it\" in \"In fact, it is also good for the mind\" refer to?",
+      "options": [
+        "Exercise.",
+        "The body.",
+        "The study.",
+        "The mind."
+      ],
+      "answer": "A",
+      "analysis": "前一句主语是 exercise，本句用 it 指代，后半句 also good for the mind 与前面 good for the body 并列，故 it 指 exercise。",
+      "passage": "Many people think that exercise is only good for the body. In fact, it is also good for the mind. A study of 1,000 workers showed that those who walked for 30 minutes at lunch felt happier and worked better in the afternoon. Experts say that exercise sends more oxygen to the brain, which helps people think more clearly. But you do not need to go to the gym every day. Walking, cycling or even cleaning the house can be helpful. The most important thing is to make exercise a part of your daily life, such as taking the stairs instead of the lift. Start with a short walk today, and you will feel the difference soon."
+    },
+    {
+      "id": "read-20",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "life",
+      "stem": "Which of the following is an example of making exercise a part of daily life?",
+      "options": [
+        "Taking the stairs instead of the lift.",
+        "Going to the gym once a year.",
+        "Sitting at the desk all day.",
+        "Drinking more coffee before work."
+      ],
+      "answer": "A",
+      "analysis": "倒数第二句 such as taking the stairs instead of the lift 就是「把运动融入日常生活」的例子。",
+      "passage": "Many people think that exercise is only good for the body. In fact, it is also good for the mind. A study of 1,000 workers showed that those who walked for 30 minutes at lunch felt happier and worked better in the afternoon. Experts say that exercise sends more oxygen to the brain, which helps people think more clearly. But you do not need to go to the gym every day. Walking, cycling or even cleaning the house can be helpful. The most important thing is to make exercise a part of your daily life, such as taking the stairs instead of the lift. Start with a short walk today, and you will feel the difference soon."
+    },
+    {
+      "id": "read-21",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "robot",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        "Robots used at home today and their limits.",
+        "Robots that will take the place of all workers.",
+        "Why factories should not use robots.",
+        "Robots that can do everything for people."
+      ],
+      "answer": "A",
+      "analysis": "文章先说机器人进入家庭能做什么，再转折说它们「not good at everything」的局限，主旨是家用机器人的作用和不足。",
+      "passage": "Ten years ago, only big factories used robots. Today robots are coming into our homes. A cleaning robot can sweep the floor by itself, and it will go back to charge when its battery is low. Some robots can even talk with people and tell them the weather. However, robots are not good at everything. They cannot clean under the bed, carry a heavy box upstairs or look after a young child. That is why some people still believe that a robot can never take the place of a real family member. Maybe the best idea is to think of robots as helpers, not masters."
+    },
+    {
+      "id": "read-22",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "battery",
+      "stem": "What will a cleaning robot do when its battery is low?",
+      "options": [
+        "It will stop working for ever.",
+        "It will go back to charge.",
+        "It will ask people for help.",
+        "It will clean under the bed."
+      ],
+      "answer": "B",
+      "analysis": "第二句 it will go back to charge when its battery is low 说明没电时会自己回去充电。",
+      "passage": "Ten years ago, only big factories used robots. Today robots are coming into our homes. A cleaning robot can sweep the floor by itself, and it will go back to charge when its battery is low. Some robots can even talk with people and tell them the weather. However, robots are not good at everything. They cannot clean under the bed, carry a heavy box upstairs or look after a young child. That is why some people still believe that a robot can never take the place of a real family member. Maybe the best idea is to think of robots as helpers, not masters."
+    },
+    {
+      "id": "read-23",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 1,
+      "word": "bed",
+      "stem": "Which of the following is a weakness of robots?",
+      "options": [
+        "They cannot sweep the floor.",
+        "They cannot clean under the bed.",
+        "They cannot tell the weather.",
+        "They cannot talk with people."
+      ],
+      "answer": "B",
+      "analysis": "第四、五句指出机器人不能 clean under the bed、搬重物上楼或照看小孩，后两项是其做不到的事；能扫地、能聊天下天气是它们会做的。",
+      "passage": "Ten years ago, only big factories used robots. Today robots are coming into our homes. A cleaning robot can sweep the floor by itself, and it will go back to charge when its battery is low. Some robots can even talk with people and tell them the weather. However, robots are not good at everything. They cannot clean under the bed, carry a heavy box upstairs or look after a young child. That is why some people still believe that a robot can never take the place of a real family member. Maybe the best idea is to think of robots as helpers, not masters."
+    },
+    {
+      "id": "read-24",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 3,
+      "word": "place",
+      "stem": "What does \"take the place of\" mean in the passage?",
+      "options": [
+        "Replace.",
+        "Look after.",
+        "Play with.",
+        "Agree with."
+      ],
+      "answer": "A",
+      "analysis": "take the place of sb/sth 意为「取代、代替某人或某物」，相当于 replace；语境是机器人永远不能代替真正的家人。",
+      "passage": "Ten years ago, only big factories used robots. Today robots are coming into our homes. A cleaning robot can sweep the floor by itself, and it will go back to charge when its battery is low. Some robots can even talk with people and tell them the weather. However, robots are not good at everything. They cannot clean under the bed, carry a heavy box upstairs or look after a young child. That is why some people still believe that a robot can never take the place of a real family member. Maybe the best idea is to think of robots as helpers, not masters."
+    },
+    {
+      "id": "read-25",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "family",
+      "stem": "What is the writer's opinion about robots?",
+      "options": [
+        "They should be thought of as helpers.",
+        "They are better than real family members.",
+        "They are useless at home.",
+        "They should only work in factories."
+      ],
+      "answer": "A",
+      "analysis": "最后一句 think of robots as helpers, not masters 表明作者认为机器人是帮手，不是主人。",
+      "passage": "Ten years ago, only big factories used robots. Today robots are coming into our homes. A cleaning robot can sweep the floor by itself, and it will go back to charge when its battery is low. Some robots can even talk with people and tell them the weather. However, robots are not good at everything. They cannot clean under the bed, carry a heavy box upstairs or look after a young child. That is why some people still believe that a robot can never take the place of a real family member. Maybe the best idea is to think of robots as helpers, not masters."
+    },
+    {
+      "id": "cloze-06",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "tree",
+      "stem": "（1）选入最合适的一项",
+      "options": [
+        "ate",
+        "bought",
+        "sold",
+        "threw"
+      ],
+      "answer": "A",
+      "analysis": "老人回忆小时候「吃」过父亲种的树的果子：eat 的过去式 ate；bought 买、sold 卖、threw 扔，都不符合「父亲为我种树」的语境。",
+      "passage": "One spring morning, an old man planted a young tree beside the road. A young man passed by and asked him why. 'You are old,' he said. 'You will never eat the fruit of this tree.' The old man smiled and answered, 'My father planted trees for me when I was young. I (1)____ the fruit as a child. Now I want to do the same for the children after me.' The young man said (2)____ and went away. He began to understand that (3)____ is not only about today. A few years (4)____, the tree grew big and gave sweet fruit to every child in the village. The old man is gone, but his (5)____ stays in people's hearts."
+    },
+    {
+      "id": "cloze-07",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "tree",
+      "stem": "（2）选入最合适的一项",
+      "options": [
+        "something",
+        "anything",
+        "nothing",
+        "everything"
+      ],
+      "answer": "C",
+      "analysis": "年轻人听了老人的话无言以对：say nothing 什么也没说；something / anything / everything 与 said 搭配都不表达「沉默」的意思。",
+      "passage": "One spring morning, an old man planted a young tree beside the road. A young man passed by and asked him why. 'You are old,' he said. 'You will never eat the fruit of this tree.' The old man smiled and answered, 'My father planted trees for me when I was young. I (1)____ the fruit as a child. Now I want to do the same for the children after me.' The young man said (2)____ and went away. He began to understand that (3)____ is not only about today. A few years (4)____, the tree grew big and gave sweet fruit to every child in the village. The old man is gone, but his (5)____ stays in people's hearts."
+    },
+    {
+      "id": "cloze-08",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "tree",
+      "stem": "（3）选入最合适的一项",
+      "options": [
+        "giving",
+        "taking",
+        "eating",
+        "spending"
+      ],
+      "answer": "A",
+      "analysis": "老人自己吃过上一辈种的果子，又为下一代种树，是「给予」：giving is not only about today；taking（索取）、eating、spending 都不合上下文。",
+      "passage": "One spring morning, an old man planted a young tree beside the road. A young man passed by and asked him why. 'You are old,' he said. 'You will never eat the fruit of this tree.' The old man smiled and answered, 'My father planted trees for me when I was young. I (1)____ the fruit as a child. Now I want to do the same for the children after me.' The young man said (2)____ and went away. He began to understand that (3)____ is not only about today. A few years (4)____, the tree grew big and gave sweet fruit to every child in the village. The old man is gone, but his (5)____ stays in people's hearts."
+    },
+    {
+      "id": "cloze-09",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 1,
+      "word": "tree",
+      "stem": "（4）选入最合适的一项",
+      "options": [
+        "later",
+        "ago",
+        "before",
+        "after"
+      ],
+      "answer": "A",
+      "analysis": "a few years later 几年之后，与全文叙述顺序一致；ago 以现在为起点，before / after 后面不能这样单独使用。",
+      "passage": "One spring morning, an old man planted a young tree beside the road. A young man passed by and asked him why. 'You are old,' he said. 'You will never eat the fruit of this tree.' The old man smiled and answered, 'My father planted trees for me when I was young. I (1)____ the fruit as a child. Now I want to do the same for the children after me.' The young man said (2)____ and went away. He began to understand that (3)____ is not only about today. A few years (4)____, the tree grew big and gave sweet fruit to every child in the village. The old man is gone, but his (5)____ stays in people's hearts."
+    },
+    {
+      "id": "cloze-10",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "tree",
+      "stem": "（5）选入最合适的一项",
+      "options": [
+        "kindness",
+        "money",
+        "sadness",
+        "anger"
+      ],
+      "answer": "A",
+      "analysis": "老人虽然不在了，但他的善意（kindness）留在人们心里；money、sadness、anger 与种树为后人分享果实的语境不符。",
+      "passage": "One spring morning, an old man planted a young tree beside the road. A young man passed by and asked him why. 'You are old,' he said. 'You will never eat the fruit of this tree.' The old man smiled and answered, 'My father planted trees for me when I was young. I (1)____ the fruit as a child. Now I want to do the same for the children after me.' The young man said (2)____ and went away. He began to understand that (3)____ is not only about today. A few years (4)____, the tree grew big and gave sweet fruit to every child in the village. The old man is gone, but his (5)____ stays in people's hearts."
+    },
+    {
+      "id": "cloze-11",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "word",
+      "stem": "（1）选入最合适的一项",
+      "options": [
+        "after",
+        "in",
+        "during",
+        "since"
+      ],
+      "answer": "A",
+      "analysis": "forget them after a few days 几天之后就把它们忘了，表「经过一段时间之后」用 after；in + 一段时间通常与将来时连用。",
+      "passage": "Wang Tao was weak in English last year. He could not remember new words, and he often forgot them (1)____ a few days. His teacher told him to write each new word on a card and (2)____ it in his pocket. When he had time, he would take it out and read it again and again. He also read English stories, (3)____ they were easy ones at first. Slowly, his English became better. This term he got a good (4)____ in the exam. 'Learning English is like (5)____ a mountain,' he says. 'You cannot get to the top in one day, but if you keep climbing, you will make it.'"
+    },
+    {
+      "id": "cloze-12",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 1,
+      "word": "word",
+      "stem": "（2）选入最合适的一项",
+      "options": [
+        "put",
+        "put on",
+        "take",
+        "bring"
+      ],
+      "answer": "A",
+      "analysis": "把写好的卡片「放」进口袋用 put sth in...；put on 是穿上/戴上；take 是拿走，bring 是带来，方向都不对（卡片放在他口袋，所以要 put）。",
+      "passage": "Wang Tao was weak in English last year. He could not remember new words, and he often forgot them (1)____ a few days. His teacher told him to write each new word on a card and (2)____ it in his pocket. When he had time, he would take it out and read it again and again. He also read English stories, (3)____ they were easy ones at first. Slowly, his English became better. This term he got a good (4)____ in the exam. 'Learning English is like (5)____ a mountain,' he says. 'You cannot get to the top in one day, but if you keep climbing, you will make it.'"
+    },
+    {
+      "id": "cloze-13",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "word",
+      "stem": "（3）选入最合适的一项",
+      "options": [
+        "although",
+        "because",
+        "unless",
+        "until"
+      ],
+      "answer": "A",
+      "analysis": "前面说他读英语故事，后面说一开始是简单的故事：前后是让步关系，用 although「虽然」；because 因果颠倒，unless / until 不合语义。",
+      "passage": "Wang Tao was weak in English last year. He could not remember new words, and he often forgot them (1)____ a few days. His teacher told him to write each new word on a card and (2)____ it in his pocket. When he had time, he would take it out and read it again and again. He also read English stories, (3)____ they were easy ones at first. Slowly, his English became better. This term he got a good (4)____ in the exam. 'Learning English is like (5)____ a mountain,' he says. 'You cannot get to the top in one day, but if you keep climbing, you will make it.'"
+    },
+    {
+      "id": "cloze-14",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 1,
+      "word": "word",
+      "stem": "（4）选入最合适的一项",
+      "options": [
+        "grade",
+        "price",
+        "habit",
+        "report"
+      ],
+      "answer": "A",
+      "analysis": "got a good grade in the exam 考试取得了好成绩；price 价格、habit 习惯、report 报告，都不与 in the exam 搭配。",
+      "passage": "Wang Tao was weak in English last year. He could not remember new words, and he often forgot them (1)____ a few days. His teacher told him to write each new word on a card and (2)____ it in his pocket. When he had time, he would take it out and read it again and again. He also read English stories, (3)____ they were easy ones at first. Slowly, his English became better. This term he got a good (4)____ in the exam. 'Learning English is like (5)____ a mountain,' he says. 'You cannot get to the top in one day, but if you keep climbing, you will make it.'"
+    },
+    {
+      "id": "cloze-15",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "word",
+      "stem": "（5）选入最合适的一项",
+      "options": [
+        "climb",
+        "climbing",
+        "to climb",
+        "climbed"
+      ],
+      "answer": "B",
+      "analysis": "like doing sth 像做某事，此处是介词 like（像）后接动名词：like climbing a mountain 像爬山一样；to climb 会误读为「喜欢去爬」。",
+      "passage": "Wang Tao was weak in English last year. He could not remember new words, and he often forgot them (1)____ a few days. His teacher told him to write each new word on a card and (2)____ it in his pocket. When he had time, he would take it out and read it again and again. He also read English stories, (3)____ they were easy ones at first. Slowly, his English became better. This term he got a good (4)____ in the exam. 'Learning English is like (5)____ a mountain,' he says. 'You cannot get to the top in one day, but if you keep climbing, you will make it.'"
+    },
+    {
+      "id": "cloze-16",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "water",
+      "stem": "（1）选入最合适的一项",
+      "options": [
+        "run",
+        "running",
+        "to run",
+        "ran"
+      ],
+      "answer": "B",
+      "analysis": "leave sth doing 让某物一直处于某种状态中：leave the tap running 让水龙头一直流水；run / to run / ran 都不符合 leave 的这一用法。",
+      "passage": "Water is important to us, but many people still waste it. In a school, some students often leave the tap (1)____ after washing their hands. A teacher suggested that the students should be told how to save water. The next week, the students made (2)____ posters and put them next to each tap. On the posters, you could read: 'Don't (3)____ the water running!' 'Turn it off after you use it.' To their surprise, the monthly water bill of the school dropped by (4)____ ten percent. One student said, 'Small actions can (5)____ a big difference.'"
+    },
+    {
+      "id": "cloze-17",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 1,
+      "word": "water",
+      "stem": "（2）选入最合适的一项",
+      "options": [
+        "any",
+        "some",
+        "little",
+        "few"
+      ],
+      "answer": "B",
+      "analysis": "肯定句中「做了一些海报」用 some posters；any 多用于否定/疑问句；little / few 表「几乎没有」，与语境不符。",
+      "passage": "Water is important to us, but many people still waste it. In a school, some students often leave the tap (1)____ after washing their hands. A teacher suggested that the students should be told how to save water. The next week, the students made (2)____ posters and put them next to each tap. On the posters, you could read: 'Don't (3)____ the water running!' 'Turn it off after you use it.' To their surprise, the monthly water bill of the school dropped by (4)____ ten percent. One student said, 'Small actions can (5)____ a big difference.'"
+    },
+    {
+      "id": "cloze-18",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "water",
+      "stem": "（3）选入最合适的一项",
+      "options": [
+        "leave",
+        "let",
+        "keep",
+        "get"
+      ],
+      "answer": "A",
+      "analysis": "提示语 Don't leave the water running! 别让水一直流着；let / keep / get 不与 the water running 这样搭配表达此意。",
+      "passage": "Water is important to us, but many people still waste it. In a school, some students often leave the tap (1)____ after washing their hands. A teacher suggested that the students should be told how to save water. The next week, the students made (2)____ posters and put them next to each tap. On the posters, you could read: 'Don't (3)____ the water running!' 'Turn it off after you use it.' To their surprise, the monthly water bill of the school dropped by (4)____ ten percent. One student said, 'Small actions can (5)____ a big difference.'"
+    },
+    {
+      "id": "cloze-19",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "water",
+      "stem": "（4）选入最合适的一项",
+      "options": [
+        "nearly",
+        "hardly",
+        "rarely",
+        "badly"
+      ],
+      "answer": "A",
+      "analysis": "水费「下降了将近百分之十」用 nearly ten percent；hardly / rarely 都是否定「几乎不」，与 dropped by 搭配会变成「几乎没降」；badly 不修饰百分比。",
+      "passage": "Water is important to us, but many people still waste it. In a school, some students often leave the tap (1)____ after washing their hands. A teacher suggested that the students should be told how to save water. The next week, the students made (2)____ posters and put them next to each tap. On the posters, you could read: 'Don't (3)____ the water running!' 'Turn it off after you use it.' To their surprise, the monthly water bill of the school dropped by (4)____ ten percent. One student said, 'Small actions can (5)____ a big difference.'"
+    },
+    {
+      "id": "cloze-20",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 1,
+      "word": "water",
+      "stem": "（5）选入最合适的一项",
+      "options": [
+        "make",
+        "take",
+        "do",
+        "get"
+      ],
+      "answer": "A",
+      "analysis": "make a difference 是固定搭配，意为「起作用、产生影响」；take / do / get 都不与 a difference 搭配。",
+      "passage": "Water is important to us, but many people still waste it. In a school, some students often leave the tap (1)____ after washing their hands. A teacher suggested that the students should be told how to save water. The next week, the students made (2)____ posters and put them next to each tap. On the posters, you could read: 'Don't (3)____ the water running!' 'Turn it off after you use it.' To their surprise, the monthly water bill of the school dropped by (4)____ ten percent. One student said, 'Small actions can (5)____ a big difference.'"
+    },
+    {
+      "id": "tf-06",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "library",
+      "stem": "When will the school library be closed?",
+      "options": [
+        "From June 9 to June 11.",
+        "From June 10 to June 12.",
+        "From June 11 to June 13.",
+        "On June 13 only."
+      ],
+      "answer": "B",
+      "analysis": "第一句明确 closed for three days next week, from June 10 to June 12。",
+      "passage": "Notice: The school library will be closed for three days next week, from June 10 to June 12, because workers are going to paint the walls and put in new lights. All books must be returned before June 9. During these three days, students can study in the reading room on the third floor, but they cannot borrow books. The library will open again on June 13 at 8:00 a.m. We are sorry for any trouble this may bring to you."
+    },
+    {
+      "id": "tf-07",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "wall",
+      "stem": "Why will the library be closed?",
+      "options": [
+        "To move to a new building.",
+        "To paint the walls and put in new lights.",
+        "To buy more books.",
+        "For the summer holiday."
+      ],
+      "answer": "B",
+      "analysis": "第一句 because workers are going to paint the walls and put in new lights 给出闭馆原因。",
+      "passage": "Notice: The school library will be closed for three days next week, from June 10 to June 12, because workers are going to paint the walls and put in new lights. All books must be returned before June 9. During these three days, students can study in the reading room on the third floor, but they cannot borrow books. The library will open again on June 13 at 8:00 a.m. We are sorry for any trouble this may bring to you."
+    },
+    {
+      "id": "tf-08",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 2,
+      "word": "study",
+      "stem": "Where can students study during those days?",
+      "options": [
+        "In the reading room on the third floor.",
+        "In the library on the first floor.",
+        "In their homes only.",
+        "In the workers' room."
+      ],
+      "answer": "A",
+      "analysis": "文章说 students can study in the reading room on the third floor；其余选项文中都找不到依据。",
+      "passage": "Notice: The school library will be closed for three days next week, from June 10 to June 12, because workers are going to paint the walls and put in new lights. All books must be returned before June 9. During these three days, students can study in the reading room on the third floor, but they cannot borrow books. The library will open again on June 13 at 8:00 a.m. We are sorry for any trouble this may bring to you."
+    },
+    {
+      "id": "tf-09",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 2,
+      "word": "borrow",
+      "stem": "What can students NOT do during those three days?",
+      "options": [
+        "Study in the reading room.",
+        "Borrow books.",
+        "Read the notice carefully.",
+        "Wait until June 13."
+      ],
+      "answer": "B",
+      "analysis": "文中 but they cannot borrow books 说明这三天不能借书；在阅览室学习是允许的。",
+      "passage": "Notice: The school library will be closed for three days next week, from June 10 to June 12, because workers are going to paint the walls and put in new lights. All books must be returned before June 9. During these three days, students can study in the reading room on the third floor, but they cannot borrow books. The library will open again on June 13 at 8:00 a.m. We are sorry for any trouble this may bring to you."
+    },
+    {
+      "id": "tf-10",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "open",
+      "stem": "When will the library open again?",
+      "options": [
+        "On June 9 at 8:00 a.m.",
+        "On June 12 at 8:00 a.m.",
+        "On June 13 at 8:00 a.m.",
+        "On June 13 at 9:00 a.m."
+      ],
+      "answer": "C",
+      "analysis": "最后一句 The library will open again on June 13 at 8:00 a.m 给出重新开放的时间。",
+      "passage": "Notice: The school library will be closed for three days next week, from June 10 to June 12, because workers are going to paint the walls and put in new lights. All books must be returned before June 9. During these three days, students can study in the reading room on the third floor, but they cannot borrow books. The library will open again on June 13 at 8:00 a.m. We are sorry for any trouble this may bring to you."
+    },
+    {
+      "id": "tf-11",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "park",
+      "stem": "Who cleaned the park last Saturday?",
+      "options": [
+        "The students of Class Two.",
+        "A group of old men.",
+        "The teachers of the school.",
+        "The workers of the park."
+      ],
+      "answer": "A",
+      "analysis": "第一句 the students of Class Two had a Clean-up Day in the People's Park 说明是二班学生。",
+      "passage": "Last Saturday, the students of Class Two had a Clean-up Day in the People's Park. They started at 8:30 in the morning, and each student carried a bag. They picked up rubbish from the grass and around the lake. In two hours they collected 20 bags of rubbish. At noon they stopped to have lunch under the trees. After lunch, an old man gave them a talk about how to protect the environment. He said that taking a reusable bag when shopping could save hundreds of plastic bags a year. The students promised to tell their families about it. All of them were tired but happy that day."
+    },
+    {
+      "id": "tf-12",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "hour",
+      "stem": "How long did they pick up rubbish?",
+      "options": [
+        "For 30 minutes.",
+        "For two hours.",
+        "For half a day.",
+        "For 20 hours."
+      ],
+      "answer": "B",
+      "analysis": "第四句 In two hours they collected 20 bags of rubbish 说明捡垃圾用了两小时。",
+      "passage": "Last Saturday, the students of Class Two had a Clean-up Day in the People's Park. They started at 8:30 in the morning, and each student carried a bag. They picked up rubbish from the grass and around the lake. In two hours they collected 20 bags of rubbish. At noon they stopped to have lunch under the trees. After lunch, an old man gave them a talk about how to protect the environment. He said that taking a reusable bag when shopping could save hundreds of plastic bags a year. The students promised to tell their families about it. All of them were tired but happy that day."
+    },
+    {
+      "id": "tf-13",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 2,
+      "word": "environment",
+      "stem": "What did the old man talk about?",
+      "options": [
+        "How to make plastic bags.",
+        "How to protect the environment.",
+        "How to clean the lake.",
+        "How to plant trees in the park."
+      ],
+      "answer": "B",
+      "analysis": "第六句 an old man gave them a talk about how to protect the environment。",
+      "passage": "Last Saturday, the students of Class Two had a Clean-up Day in the People's Park. They started at 8:30 in the morning, and each student carried a bag. They picked up rubbish from the grass and around the lake. In two hours they collected 20 bags of rubbish. At noon they stopped to have lunch under the trees. After lunch, an old man gave them a talk about how to protect the environment. He said that taking a reusable bag when shopping could save hundreds of plastic bags a year. The students promised to tell their families about it. All of them were tired but happy that day."
+    },
+    {
+      "id": "tf-14",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 2,
+      "word": "bag",
+      "stem": "According to the old man, what can save hundreds of plastic bags a year?",
+      "options": [
+        "Taking a reusable bag when shopping.",
+        "Collecting rubbish every day.",
+        "Using a paper bag only at night.",
+        "Telling families about the talk."
+      ],
+      "answer": "A",
+      "analysis": "第七句 He said that taking a reusable bag when shopping could save hundreds of plastic bags a year。",
+      "passage": "Last Saturday, the students of Class Two had a Clean-up Day in the People's Park. They started at 8:30 in the morning, and each student carried a bag. They picked up rubbish from the grass and around the lake. In two hours they collected 20 bags of rubbish. At noon they stopped to have lunch under the trees. After lunch, an old man gave them a talk about how to protect the environment. He said that taking a reusable bag when shopping could save hundreds of plastic bags a year. The students promised to tell their families about it. All of them were tired but happy that day."
+    },
+    {
+      "id": "tf-15",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "happy",
+      "stem": "How did the students feel that day?",
+      "options": [
+        "Tired but happy.",
+        "Angry and afraid.",
+        "Bored but relaxed.",
+        "Excited but worried."
+      ],
+      "answer": "A",
+      "analysis": "末句 All of them were tired but happy that day。",
+      "passage": "Last Saturday, the students of Class Two had a Clean-up Day in the People's Park. They started at 8:30 in the morning, and each student carried a bag. They picked up rubbish from the grass and around the lake. In two hours they collected 20 bags of rubbish. At noon they stopped to have lunch under the trees. After lunch, an old man gave them a talk about how to protect the environment. He said that taking a reusable bag when shopping could save hundreds of plastic bags a year. The students promised to tell their families about it. All of them were tired but happy that day."
+    },
+    {
+      "id": "tc-06",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "help",
+      "stem": "It is no use asking him for help.",
+      "options": [
+        "It is not useful to ask him for help.",
+        "He is not able to help us.",
+        "He does not need our help.",
+        "It is not worth helping him."
+      ],
+      "answer": "A",
+      "analysis": "It is no use doing sth = 做某事没有用处/没有用。A 项「向他求助没有用」准确；B 说的是他的能力，C 说他需要帮助，D 把 help 的对象弄反了。"
+    },
+    {
+      "id": "tc-07",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "read",
+      "stem": "The more you read, the more you will know.",
+      "options": [
+        "The more books you read, the more knowledge you will get.",
+        "You should read more and know less.",
+        "Read as much as you can, and you will read better.",
+        "The more you know, the more you should read."
+      ],
+      "answer": "A",
+      "analysis": "the more..., the more... 意为「越……就越……」，前一分句是条件、后一分句是结果。D 项把条件和结果颠倒了；B、C 意思不符。"
+    },
+    {
+      "id": "tc-08",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "teacher",
+      "stem": "He has worked as a teacher since he graduated from college.",
+      "options": [
+        "He has been a teacher since he left college.",
+        "He worked as a teacher in a college.",
+        "He left college to study teaching.",
+        "He has planned to be a teacher after college."
+      ],
+      "answer": "A",
+      "analysis": "since + 过去时从句表示「自从……以来一直」，主句用现在完成时。graduated from college 毕业离校，对应 left college；B 误为「在大学里当老师」，D 把「一直在做」错译成「打算」。"
+    },
+    {
+      "id": "tc-09",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "laugh",
+      "stem": "I can't help laughing when I see his funny face.",
+      "options": [
+        "I cannot stop myself from laughing when I see his funny face.",
+        "I cannot help him when he laughs.",
+        "I can't laugh when I see his funny face.",
+        "I didn't help him with his funny face."
+      ],
+      "answer": "A",
+      "analysis": "can't help doing sth 是固定搭配「忍不住做某事」，不是「不能帮他」。A 正确；B、D 把 help 按字面误解，C 意思相反。"
+    },
+    {
+      "id": "tc-10",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "sleep",
+      "stem": "It was not until midnight that he fell asleep.",
+      "options": [
+        "He did not fall asleep until midnight.",
+        "He fell asleep before midnight.",
+        "He was awake after midnight.",
+        "He went to bed at midnight."
+      ],
+      "answer": "A",
+      "analysis": "not...until... 意为「直到……才……」，是强调句 It was... that 强调时间；A 正确。B 说午夜前睡着，C 说午夜后还醒着，均与原文相反；D 把「睡着」换成「上床」。"
+    },
+    {
+      "id": "tc-11",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "hour",
+      "stem": "He spent two hours finishing the task.",
+      "options": [
+        "It took him two hours to finish the task.",
+        "He finished the task two hours ago.",
+        "He asked someone else to finish the task in two hours.",
+        "He still needs two more hours for the task."
+      ],
+      "answer": "A",
+      "analysis": "spend time doing sth 与 It takes sb time to do sth 可同义转换：他花了两个小时完成任务。B 把「花了两小时」误作「两小时前完成」，C、D 均无依据。"
+    },
+    {
+      "id": "tc-12",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "park",
+      "stem": "She asked me to wait for her at the gate of the park.",
+      "options": [
+        "She wanted me to wait for her at the gate of the park.",
+        "She asked me where the gate of the park was.",
+        "She told me to pick her up at the park.",
+        "She said she would wait for me at the gate of the park."
+      ],
+      "answer": "A",
+      "analysis": "ask sb to do sth 要求/请求某人做某事；A 中 wanted me to wait for her 与之同义。B 把请求误作询问地点，C 把「等她」误作「接她」，D 把主语和宾语弄反。"
+    },
+    {
+      "id": "tc-13",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 3,
+      "word": "answer",
+      "stem": "Not all the students know the answer.",
+      "options": [
+        "Some of the students do not know the answer.",
+        "None of the students knows the answer.",
+        "All the students know the answer.",
+        "No student wants to answer it."
+      ],
+      "answer": "A",
+      "analysis": "Not all... 是部分否定「并非所有……都……」，等于「有些……不……」；B 是全否定「没有一个人知道」，C 与原文相反，D 把「知道答案」误作「回答」。"
+    },
+    {
+      "id": "tc-14",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "film",
+      "stem": "The film is worth seeing a second time.",
+      "options": [
+        "The film is so good that you should watch it again.",
+        "The film should be watched twice a day.",
+        "The film was shown for the second time.",
+        "The film is better than the second one."
+      ],
+      "answer": "A",
+      "analysis": "be worth doing 意为「值得做」，a second time 是「再一次、第二遍」（不是「一天两次」，也不是「第二次上映」）。A 正确。"
+    },
+    {
+      "id": "tc-15",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "walk",
+      "stem": "He was so tired that he couldn't walk any further.",
+      "options": [
+        "He was too tired to walk any further.",
+        "He was tired but still wanted to walk further.",
+        "He walked very fast because he was tired.",
+        "He was so tired that he walked further."
+      ],
+      "answer": "A",
+      "analysis": "so... that... not = too... to...「太……以至于不能……」。A 正确；B 的「还想继续走」、C 的「走得很快」、D 的「走得更远」都与原文相反。"
+    },
+    {
+      "id": "tc-16",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "meeting",
+      "stem": "The meeting has been put off until next Monday.",
+      "options": [
+        "The meeting has been delayed to next Monday.",
+        "The meeting has been moved to next Monday and will last a week.",
+        "The meeting has been cancelled for next Monday.",
+        "The meeting will end next Monday."
+      ],
+      "answer": "A",
+      "analysis": "put off 是「推迟」，has been put off 是被动语态「被推迟」，等于 has been delayed。C 的「取消」、B 的「再持续一周」、D 的「结束」都无依据。"
+    },
+    {
+      "id": "tc-17",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "together",
+      "stem": "I'll never forget the days we spent together.",
+      "options": [
+        "I will always remember the days that we spent together.",
+        "I will never remember the days we were apart.",
+        "I will never forget the day we got together.",
+        "I will always forget the days we spent together."
+      ],
+      "answer": "A",
+      "analysis": "never forget（永远不会忘记）= always remember（永远记得），同义转换。B、C 把「一起度过的日子」错译，D 把 forget 的否定弄错。"
+    },
+    {
+      "id": "tc-18",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "expect",
+      "stem": "The book is not as interesting as I expected.",
+      "options": [
+        "The book is less interesting than I had thought.",
+        "The book is more interesting than I had thought.",
+        "The book is as interesting as I had thought.",
+        "The book is not as long as I had thought."
+      ],
+      "answer": "A",
+      "analysis": "not as... as... 是「不如……（那样）……」，等于比较级 lower：less interesting than I had thought。B 更有趣、C 一样有趣、D 换成「长」，都错。"
+    },
+    {
+      "id": "tc-19",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "exam",
+      "stem": "He said nothing about the exam.",
+      "options": [
+        "He didn't say anything about the exam.",
+        "He didn't mention that he would take an exam.",
+        "He said the exam was nothing.",
+        "He talked a lot about the exam."
+      ],
+      "answer": "A",
+      "analysis": "say nothing about... = not say anything about...「对……什么也没说」。B 把范围改成「要考试」，C 按字面「考试什么都不是」，D 与原文相反。"
+    },
+    {
+      "id": "tc-20",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 1,
+      "word": "school",
+      "stem": "The boy is old enough to go to school by himself.",
+      "options": [
+        "The boy can go to school alone because he is old enough.",
+        "The boy is too old to go to school.",
+        "The boy is old enough to be sent to school by his parents.",
+        "The boy is not old enough to go to school."
+      ],
+      "answer": "A",
+      "analysis": "be old enough to do = 够大（年龄）可以做……；by himself = alone「独自」。A 正确；B、D 把「够大」说成「太大/不够大」，C 的「由父母送去」与 by himself 相反。"
+    },
+    {
+      "id": "wb-06",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "price",
+      "stem": "The price of the apples ______ by 20% last week.",
+      "options": [
+        "rose",
+        "raised",
+        "risen",
+        "rises"
+      ],
+      "answer": "A",
+      "analysis": "rise 是不及物动词「上涨」，过去式 rose；raise 是及物动词「提高」，后面必须带宾语；risen 是过去分词，不能单独作谓语；rises 与 last week 的时态不符。"
+    },
+    {
+      "id": "wb-07",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "child",
+      "stem": "We are looking for someone who can get ______ well with children.",
+      "options": [
+        "along",
+        "off",
+        "out",
+        "over"
+      ],
+      "answer": "A",
+      "analysis": "get along with sb 是固定搭配「与某人相处融洽」；get off 下车、get out 出去、get over 克服，都不与 with sb 搭配表达「相处」。"
+    },
+    {
+      "id": "wb-08",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "book",
+      "stem": "This is the ______ interesting book I have ever read.",
+      "options": [
+        "most",
+        "more",
+        "much",
+        "very"
+      ],
+      "answer": "A",
+      "analysis": "I have ever read 表示比较范围，前面有 the，用最高级 most interesting；more 是比较级，much / very 不能构成最高级。"
+    },
+    {
+      "id": "wb-09",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "early",
+      "stem": "She usually gets up at six, ______ she?",
+      "options": [
+        "doesn't",
+        "does",
+        "isn't",
+        "is"
+      ],
+      "answer": "A",
+      "analysis": "反意疑问句：前半句是肯定，前半句谓语是 gets up（一般现在时、第三人称单数），疑问部分用否定形式 doesn't。"
+    },
+    {
+      "id": "wb-10",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "homework",
+      "stem": "I ______ my homework when the phone rang.",
+      "options": [
+        "was doing",
+        "did",
+        "am doing",
+        "have done"
+      ],
+      "answer": "A",
+      "analysis": "从句 when the phone rang 是过去某个时刻，主句表示「那时正在做」，用过去进行时 was doing。"
+    },
+    {
+      "id": "wb-11",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "know",
+      "stem": "Nobody knows ______ he will come or not.",
+      "options": [
+        "whether",
+        "if",
+        "what",
+        "that"
+      ],
+      "answer": "A",
+      "analysis": "whether... or not 是固定搭配「是否」；if 不能和 or not 连用表「是否」；what / that 不符合句意。"
+    },
+    {
+      "id": "wb-12",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "river",
+      "stem": "Let's take a walk ______ the river after dinner.",
+      "options": [
+        "along",
+        "among",
+        "between",
+        "through"
+      ],
+      "answer": "A",
+      "analysis": "along the river 沿着河；among 用于三者以上中间，between 是两者之间，through 是「穿过（内部）」。"
+    },
+    {
+      "id": "wb-13",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "room",
+      "stem": "I'd like to book a room ______ two nights.",
+      "options": [
+        "for",
+        "in",
+        "at",
+        "on"
+      ],
+      "answer": "A",
+      "analysis": "for + 时间段表示「持续……时间」：book a room for two nights 订两晚的房间。"
+    },
+    {
+      "id": "wb-14",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "box",
+      "stem": "The box is too heavy ______ me to carry.",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "answer": "A",
+      "analysis": "too + 形容词 + for sb to do sth 表示「对某人来说太……以至于不能做……」；It is kind of you 这一类的 of 用于形容词描述人性格时，此处不行。"
+    },
+    {
+      "id": "wb-15",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "advice",
+      "stem": "If I ______ you, I would take her advice.",
+      "options": [
+        "were",
+        "am",
+        "was",
+        "be"
+      ],
+      "answer": "A",
+      "analysis": "与现在事实相反的虚拟条件句：if I were you，主句用 would + 动词原形。were 是虚拟语气的固定形式（口语里有 was，但考试标准答案用 were）。"
+    },
+    {
+      "id": "wb-16",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "homework",
+      "stem": "His homework ______ by the teacher every morning.",
+      "options": [
+        "is checked",
+        "checks",
+        "checking",
+        "check"
+      ],
+      "answer": "A",
+      "analysis": "homework 是「被检查」的，by the teacher 是动作执行者，every morning 表一般现在时，所以用一般现在时被动语态 is checked。"
+    },
+    {
+      "id": "wb-17",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "rain",
+      "stem": "______ the rain, the trip was very pleasant.",
+      "options": [
+        "Despite",
+        "Although",
+        "Because",
+        "Unless"
+      ],
+      "answer": "A",
+      "analysis": "the rain 是名词短语，前面要用介词 Despite「尽管」；Although 是连词，后面要接句子（Although it rained）；Because 的因果也不对（雨里旅行很愉快是让步）。"
+    },
+    {
+      "id": "wb-18",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "football",
+      "stem": "Tom is one of the best ______ in the football team.",
+      "options": [
+        "players",
+        "player",
+        "play",
+        "playing"
+      ],
+      "answer": "A",
+      "analysis": "one of + 最高级 + 复数名词「最……之一」，所以用 players。"
+    },
+    {
+      "id": "wb-19",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 2,
+      "word": "man",
+      "stem": "We met a man ______ was from Canada.",
+      "options": [
+        "who",
+        "which",
+        "whom",
+        "whose"
+      ],
+      "answer": "A",
+      "analysis": "先行词 a man 指人，从句中缺主语，用关系代词 who；whom 只作宾语，whose 作定语，which 指物。"
+    },
+    {
+      "id": "wb-20",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "meeting",
+      "stem": "I don't know ______ he said at the meeting.",
+      "options": [
+        "what",
+        "that",
+        "which",
+        "when"
+      ],
+      "answer": "A",
+      "analysis": "宾语从句 said 后缺宾语，用 what 引导，意为「他在会上说了什么」；that 不充当成分，when 只作时间状语，which 要有选择范围。"
     }
   ]
 }
