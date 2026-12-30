@@ -1,0 +1,598 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "title": "拾阶英语 · 河南专升本公共英语在线题库（自编模拟题）",
+  "questions": [
+    {
+      "id": "single-01",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "access",
+      "stem": "The new library will provide students with free ______ to the Internet.",
+      "options": [
+        "access",
+        "entrance",
+        "passage",
+        "approach"
+      ],
+      "answer": "A",
+      "analysis": "固定搭配 access to sth：使用 / 接近……的机会或权利。entrance 指「入口」，passage 指「通道、文章」，approach 指「方法、接近」。"
+    },
+    {
+      "id": "single-02",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "progress",
+      "stem": "She has made great ______ in her English study this term.",
+      "options": [
+        "progress",
+        "process",
+        "project",
+        "produce"
+      ],
+      "answer": "A",
+      "analysis": "make progress 是固定搭配，progress 为不可数名词，前面不加 a；process 是「过程」，project 是「项目」，produce 是动词「生产」。"
+    },
+    {
+      "id": "single-03",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "although",
+      "stem": "______ it was raining heavily, they went on with the sports meeting.",
+      "options": [
+        "Although",
+        "Because",
+        "Since",
+        "If"
+      ],
+      "answer": "A",
+      "analysis": "前后是让步关系：虽然下着大雨，运动会照常进行。although 引导让步状语从句，注意它不能和 but 连用。"
+    },
+    {
+      "id": "single-04",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "pollution",
+      "stem": "We must ______ the problem of air pollution as soon as possible.",
+      "options": [
+        "solve",
+        "answer",
+        "respond",
+        "reply"
+      ],
+      "answer": "A",
+      "analysis": "solve a problem 解决问题；answer 接 question / phone，respond 和 reply 通常接 to，表示「回应」。"
+    },
+    {
+      "id": "single-05",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "suggest",
+      "stem": "The teacher suggested that we ______ the report before Friday.",
+      "options": [
+        "hand in",
+        "handed in",
+        "handing in",
+        "hands in"
+      ],
+      "answer": "A",
+      "analysis": "suggest 表示「建议」时，后面的宾语从句用 (should) + 动词原形，所以用 hand in。"
+    },
+    {
+      "id": "single-06",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "visit",
+      "stem": "Tom is looking forward to ______ his pen friend in Beijing.",
+      "options": [
+        "visiting",
+        "visit",
+        "visits",
+        "visited"
+      ],
+      "answer": "A",
+      "analysis": "look forward to 中的 to 是介词，后面接名词或动名词，所以用 visiting。"
+    },
+    {
+      "id": "single-07",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "mind",
+      "stem": "Would you mind ______ the window? It is a bit cold.",
+      "options": [
+        "closing",
+        "close",
+        "to close",
+        "closed"
+      ],
+      "answer": "A",
+      "analysis": "mind doing sth 介意做某事，mind 后接动名词；Would you mind doing...? 是委婉请求的常用句型。"
+    },
+    {
+      "id": "single-08",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "accident",
+      "stem": "The boy ______ in the accident was sent to hospital at once.",
+      "options": [
+        "injured",
+        "injuring",
+        "to injure",
+        "injure"
+      ],
+      "answer": "A",
+      "analysis": "boy 与 injure 是被动关系且动作已完成，用过去分词 injured 作后置定语，相当于 who was injured。"
+    },
+    {
+      "id": "single-09",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 2,
+      "word": "balance",
+      "stem": "It is important for us to keep a ______ between study and rest.",
+      "options": [
+        "balance",
+        "mistake",
+        "secret",
+        "promise"
+      ],
+      "answer": "A",
+      "analysis": "keep a balance between A and B 在 A 与 B 之间保持平衡。"
+    },
+    {
+      "id": "single-10",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 1,
+      "word": "tomorrow",
+      "stem": "If it ______ tomorrow, we will stay at home.",
+      "options": [
+        "rains",
+        "rain",
+        "will rain",
+        "rained"
+      ],
+      "answer": "A",
+      "analysis": "if 引导条件状语从句，主句用一般将来时，从句用一般现在时表将来（主将从现），主语 it 第三人称单数，用 rains。"
+    },
+    {
+      "id": "single-11",
+      "type": "single",
+      "chapter": "单项选择",
+      "difficulty": 3,
+      "word": "only",
+      "stem": "He is the only one of the students who ______ been to Shanghai.",
+      "options": [
+        "has",
+        "have",
+        "had",
+        "is"
+      ],
+      "answer": "A",
+      "analysis": "先行词前有 the only one of 修饰时，定语从句谓语用单数；且句中有 been，需用 have / has 的完成时形式，故用 has。"
+    },
+    {
+      "id": "read-01",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "study",
+      "stem": "What does the study of 600 students suggest?",
+      "options": [
+        "Students should stay up late before an exam.",
+        "Students who sleep enough remember more new words.",
+        "Coffee is the best way to fight tiredness.",
+        "Students should walk to school every day."
+      ],
+      "answer": "B",
+      "analysis": "第二句和第三句点明研究结果：每晚睡够至少七小时的学生记住的新词更多，即睡眠充足记得更牢。",
+      "passage": "Many students believe that the best way to prepare for an exam is to stay up late. A study of 600 middle school students, however, suggests something different. The researchers found that students who slept for at least seven hours each night remembered more new words than those who stayed up until midnight. Sleep, they say, helps the brain put new information in order. In the morning, a short walk and a good breakfast also make the brain ready for the day. The leader of the study pointed out that students should not drink coffee to fight tiredness. Instead, they should make a simple plan for their study and follow it step by step. A regular habit is worth more than a long night before the exam, she said."
+    },
+    {
+      "id": "read-02",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "study",
+      "stem": "How many students took part in the study?",
+      "options": [
+        "60",
+        "600",
+        "16",
+        "7"
+      ],
+      "answer": "B",
+      "analysis": "第二句 A study of 600 middle school students 直接给出人数 600。",
+      "passage": "Many students believe that the best way to prepare for an exam is to stay up late. A study of 600 middle school students, however, suggests something different. The researchers found that students who slept for at least seven hours each night remembered more new words than those who stayed up until midnight. Sleep, they say, helps the brain put new information in order. In the morning, a short walk and a good breakfast also make the brain ready for the day. The leader of the study pointed out that students should not drink coffee to fight tiredness. Instead, they should make a simple plan for their study and follow it step by step. A regular habit is worth more than a long night before the exam, she said."
+    },
+    {
+      "id": "read-03",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "advise",
+      "stem": "What does the leader of the study advise students to do?",
+      "options": [
+        "Drink coffee to stay awake.",
+        "Study until midnight every day.",
+        "Make a simple study plan and follow it.",
+        "Sleep in the morning."
+      ],
+      "answer": "C",
+      "analysis": "倒数第三句：学生不应靠喝咖啡抗困，而应该制定简单的学习计划并按步骤执行。",
+      "passage": "Many students believe that the best way to prepare for an exam is to stay up late. A study of 600 middle school students, however, suggests something different. The researchers found that students who slept for at least seven hours each night remembered more new words than those who stayed up until midnight. Sleep, they say, helps the brain put new information in order. In the morning, a short walk and a good breakfast also make the brain ready for the day. The leader of the study pointed out that students should not drink coffee to fight tiredness. Instead, they should make a simple plan for their study and follow it step by step. A regular habit is worth more than a long night before the exam, she said."
+    },
+    {
+      "id": "read-04",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 3,
+      "word": "plan",
+      "stem": "What does the word it in the sentence ...follow it step by step refer to?",
+      "options": [
+        "the exam",
+        "the plan",
+        "the habit",
+        "the coffee"
+      ],
+      "answer": "B",
+      "analysis": "it 指代前半句的 a simple plan：制定一个简单的学习计划，并一步步照着它做。",
+      "passage": "Many students believe that the best way to prepare for an exam is to stay up late. A study of 600 middle school students, however, suggests something different. The researchers found that students who slept for at least seven hours each night remembered more new words than those who stayed up until midnight. Sleep, they say, helps the brain put new information in order. In the morning, a short walk and a good breakfast also make the brain ready for the day. The leader of the study pointed out that students should not drink coffee to fight tiredness. Instead, they should make a simple plan for their study and follow it step by step. A regular habit is worth more than a long night before the exam, she said."
+    },
+    {
+      "id": "read-05",
+      "type": "reading",
+      "chapter": "阅读理解",
+      "difficulty": 2,
+      "word": "sleep",
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "Enough sleep helps students study better.",
+        "Coffee is bad for students health.",
+        "Exams are too difficult for students.",
+        "Walking in the morning is important."
+      ],
+      "answer": "A",
+      "analysis": "全文围绕「睡眠对学习」展开：研究、原因、以及「规律的习惯值得坚持」，主旨是睡眠充足有助于学习。",
+      "passage": "Many students believe that the best way to prepare for an exam is to stay up late. A study of 600 middle school students, however, suggests something different. The researchers found that students who slept for at least seven hours each night remembered more new words than those who stayed up until midnight. Sleep, they say, helps the brain put new information in order. In the morning, a short walk and a good breakfast also make the brain ready for the day. The leader of the study pointed out that students should not drink coffee to fight tiredness. Instead, they should make a simple plan for their study and follow it step by step. A regular habit is worth more than a long night before the exam, she said."
+    },
+    {
+      "id": "cloze-01",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "help",
+      "stem": "（1）选入最合适的一项",
+      "options": [
+        "learn",
+        "learning",
+        "learned",
+        "to learn"
+      ],
+      "answer": "A",
+      "analysis": "help sb (to) do sth 帮助某人做某事，此处用动词原形 learn。",
+      "passage": "Last summer, Lily took part in a volunteer program in a small village. Every morning she helped the children (1)____ English songs. At first she was (2)____ because she had never taught before. But the children listened to her (3)____ and practised every day. By the end of the month, they could sing three songs in English. Lily was (4)____ of them. She also learned that helping others makes life (5)____."
+    },
+    {
+      "id": "cloze-02",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "nervous",
+      "stem": "（2）选入最合适的一项",
+      "options": [
+        "nervous",
+        "happy",
+        "proud",
+        "careful"
+      ],
+      "answer": "A",
+      "analysis": "后句「她从没教过书」说明她一开始紧张 nervous；happy / proud 与语境相反，careful 不合逻辑。",
+      "passage": "Last summer, Lily took part in a volunteer program in a small village. Every morning she helped the children (1)____ English songs. At first she was (2)____ because she had never taught before. But the children listened to her (3)____ and practised every day. By the end of the month, they could sing three songs in English. Lily was (4)____ of them. She also learned that helping others makes life (5)____."
+    },
+    {
+      "id": "cloze-03",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "careful",
+      "stem": "（3）选入最合适的一项",
+      "options": [
+        "careful",
+        "carefully",
+        "careless",
+        "more careful"
+      ],
+      "answer": "B",
+      "analysis": "修饰动词 listened 要用副词 carefully（认真地听）。",
+      "passage": "Last summer, Lily took part in a volunteer program in a small village. Every morning she helped the children (1)____ English songs. At first she was (2)____ because she had never taught before. But the children listened to her (3)____ and practised every day. By the end of the month, they could sing three songs in English. Lily was (4)____ of them. She also learned that helping others makes life (5)____."
+    },
+    {
+      "id": "cloze-04",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "proud",
+      "stem": "（4）选入最合适的一项",
+      "options": [
+        "famous",
+        "proud",
+        "afraid",
+        "tired"
+      ],
+      "answer": "B",
+      "analysis": "孩子们一个月后能唱三首英文歌，Lily 为他们感到自豪：be proud of sb。",
+      "passage": "Last summer, Lily took part in a volunteer program in a small village. Every morning she helped the children (1)____ English songs. At first she was (2)____ because she had never taught before. But the children listened to her (3)____ and practised every day. By the end of the month, they could sing three songs in English. Lily was (4)____ of them. She also learned that helping others makes life (5)____."
+    },
+    {
+      "id": "cloze-05",
+      "type": "cloze",
+      "chapter": "完形填空",
+      "difficulty": 2,
+      "word": "meaningful",
+      "stem": "（5）选入最合适的一项",
+      "options": [
+        "boring",
+        "meaningless",
+        "meaningful",
+        "expensive"
+      ],
+      "answer": "C",
+      "analysis": "helping others makes life meaningful 帮助别人让生活有意义；与 boring、meaningless 语义相反。",
+      "passage": "Last summer, Lily took part in a volunteer program in a small village. Every morning she helped the children (1)____ English songs. At first she was (2)____ because she had never taught before. But the children listened to her (3)____ and practised every day. By the end of the month, they could sing three songs in English. Lily was (4)____ of them. She also learned that helping others makes life (5)____."
+    },
+    {
+      "id": "tf-01",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "borrow",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "options": [
+        "You can only borrow City Bikes at one station.",
+        "Riding City Bikes is free for the first 30 minutes.",
+        "Few people ride City Bikes to work.",
+        "All the bikes are parked in the right place."
+      ],
+      "answer": "B",
+      "analysis": "第三句 The first 30 minutes are free 说明前 30 分钟免费；其余三项都与原文相反。",
+      "passage": "City Bikes are becoming popular in many cities. You can borrow a bike with your phone and return it at any station in the city. The first 30 minutes are free. Some people ride them to work instead of driving, so the air becomes cleaner. But there are also problems: some bikes are parked everywhere and block the way for people on foot. The city government says it will build more bike lanes next year."
+    },
+    {
+      "id": "tf-02",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "phone",
+      "stem": "How can people borrow a City Bike?",
+      "options": [
+        "With a phone.",
+        "With a card.",
+        "With cash.",
+        "With a key."
+      ],
+      "answer": "A",
+      "analysis": "第二句 You can borrow a bike with your phone 明确用手机借车。",
+      "passage": "City Bikes are becoming popular in many cities. You can borrow a bike with your phone and return it at any station in the city. The first 30 minutes are free. Some people ride them to work instead of driving, so the air becomes cleaner. But there are also problems: some bikes are parked everywhere and block the way for people on foot. The city government says it will build more bike lanes next year."
+    },
+    {
+      "id": "tf-03",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "instead",
+      "stem": "Why does the air become cleaner?",
+      "options": [
+        "More people drive cars to work.",
+        "People ride bikes to work instead of driving.",
+        "The bike lanes are wider.",
+        "City Bikes are very cheap."
+      ],
+      "answer": "B",
+      "analysis": "第四句：一些人骑车上班而不是开车，所以空气更干净。",
+      "passage": "City Bikes are becoming popular in many cities. You can borrow a bike with your phone and return it at any station in the city. The first 30 minutes are free. Some people ride them to work instead of driving, so the air becomes cleaner. But there are also problems: some bikes are parked everywhere and block the way for people on foot. The city government says it will build more bike lanes next year."
+    },
+    {
+      "id": "tf-04",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 2,
+      "word": "block",
+      "stem": "What problem do City Bikes bring?",
+      "options": [
+        "They cost too much money.",
+        "They are hard to borrow.",
+        "Some bikes are parked and block the way.",
+        "They run too fast."
+      ],
+      "answer": "C",
+      "analysis": "第五句空格后指出问题：有的车乱停乱放，挡了行人的路。",
+      "passage": "City Bikes are becoming popular in many cities. You can borrow a bike with your phone and return it at any station in the city. The first 30 minutes are free. Some people ride them to work instead of driving, so the air becomes cleaner. But there are also problems: some bikes are parked everywhere and block the way for people on foot. The city government says it will build more bike lanes next year."
+    },
+    {
+      "id": "tf-05",
+      "type": "true_false",
+      "chapter": "阅读判断",
+      "difficulty": 1,
+      "word": "government",
+      "stem": "What will the city government do next year?",
+      "options": [
+        "Build more bike lanes.",
+        "Buy more cars.",
+        "Stop City Bikes.",
+        "Raise the price."
+      ],
+      "answer": "A",
+      "analysis": "最后一句：市政府说明年将修建更多自行车道。",
+      "passage": "City Bikes are becoming popular in many cities. You can borrow a bike with your phone and return it at any station in the city. The first 30 minutes are free. Some people ride them to work instead of driving, so the air becomes cleaner. But there are also problems: some bikes are parked everywhere and block the way for people on foot. The city government says it will build more bike lanes next year."
+    },
+    {
+      "id": "tc-01",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "worth",
+      "stem": "The book is worth reading twice.",
+      "options": [
+        "这本书值得读两遍。",
+        "这本书比读两遍还值钱。",
+        "这本书读两遍也没有用。",
+        "这本书已经被读了两遍。"
+      ],
+      "answer": "A",
+      "analysis": "be worth doing 意为「值得做」，worth 后接动名词主动形式表被动意义。B 项把 worth 译成「值钱」，C 项否定弄反，D 项把未做的动作说成已完成。"
+    },
+    {
+      "id": "tc-02",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "report",
+      "stem": "Not until midnight did he finish the report.",
+      "options": [
+        "他直到午夜才完成报告。",
+        "他还没到午夜就完成了报告。",
+        "他完成报告后才到午夜。",
+        "午夜之前他就完成了报告。"
+      ],
+      "answer": "A",
+      "analysis": "Not until... 置于句首引起部分倒装，意思是「直到……才……」：他直到午夜才完成报告。B、D 把时间说反，C 因果顺序颠倒。"
+    },
+    {
+      "id": "tc-03",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "system",
+      "stem": "It took me two hours to get used to the new system.",
+      "options": [
+        "我花了两个小时才熟悉这个新系统。",
+        "我用了两个小时才安装这个新系统。",
+        "这个新系统花了我两个小时。",
+        "我以前两个小时就能用好这个系统。"
+      ],
+      "answer": "A",
+      "analysis": "It takes sb some time to do sth 花某人多少时间做某事；get used to 是「习惯于、熟悉」。B 项把 get used to 误译为「安装」。"
+    },
+    {
+      "id": "tc-04",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "hardly",
+      "stem": "We can hardly finish the task on time without your help.",
+      "options": [
+        "没有你的帮助，我们几乎不能按时完成任务。",
+        "没有你的帮助，我们肯定能按时完成任务。",
+        "没有你的帮助，我们不想按时完成任务。",
+        "有了你的帮助，我们几乎不能按时完成任务。"
+      ],
+      "answer": "A",
+      "analysis": "hardly 是「几乎不」表否定；without your help 是「没有你的帮助」。B 项丢掉了 hardly 的否定，D 项把 without 误作「有了」。"
+    },
+    {
+      "id": "tc-05",
+      "type": "trans_choice",
+      "chapter": "英译汉选择",
+      "difficulty": 2,
+      "word": "homework",
+      "stem": "The teacher asked us to hand in the homework by Friday.",
+      "options": [
+        "老师要求我们在周五之前交作业。",
+        "老师要求我们在周五之后交作业。",
+        "老师问我们周五要不要交作业。",
+        "老师帮我们在周五交了作业。"
+      ],
+      "answer": "A",
+      "analysis": "ask sb to do sth 要求某人做某事；hand in 上交；by Friday 是「周五之前（不迟于周五）」。B 项把 by 译成「之后」，C 项把要求译成询问。"
+    },
+    {
+      "id": "wb-01",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "habit",
+      "stem": "Reading every day is a good ______.",
+      "options": [
+        "habit",
+        "hobby",
+        "job",
+        "idea"
+      ],
+      "answer": "A",
+      "analysis": "读英语方的习惯用 habit（习惯）；hobby 是「业余爱好」，job 是「工作」，idea 是「想法」。"
+    },
+    {
+      "id": "wb-02",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "door",
+      "stem": "Please ______ the door when you leave the classroom.",
+      "options": [
+        "close",
+        "closed",
+        "closing",
+        "to close"
+      ],
+      "answer": "A",
+      "analysis": "Please 开头的祈使句用动词原形 close。"
+    },
+    {
+      "id": "wb-03",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "dangerous",
+      "stem": "It is ______ to swim in the river without an adult.",
+      "options": [
+        "dangerous",
+        "danger",
+        "dangerously",
+        "endangered"
+      ],
+      "answer": "A",
+      "analysis": "It is + 形容词 + to do sth 句型，此处用形容词 dangerous（危险的）；danger 是名词，dangerously 是副词。"
+    },
+    {
+      "id": "wb-04",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "since",
+      "stem": "He has lived in Beijing ______ 2015.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "during"
+      ],
+      "answer": "A",
+      "analysis": "主句用现在完成时，后面接时间点是「since + 过去时间点」；for 后接时间段（如 for five years）。"
+    },
+    {
+      "id": "wb-05",
+      "type": "word_bank",
+      "chapter": "选词填空",
+      "difficulty": 1,
+      "word": "encourage",
+      "stem": "My mother always ______ me to study hard.",
+      "options": [
+        "encourages",
+        "encourage",
+        "encouraging",
+        "to encourage"
+      ],
+      "answer": "A",
+      "analysis": "主语 My mother 第三人称单数，一般现在时谓语加 -s：encourages；encourage sb to do sth 鼓励某人做某事。"
+    }
+  ]
+}
