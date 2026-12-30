@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updated": "2026-12-30",
  "title": "拾阶英语 · 河南专升本公共英语在线题库（自编模拟题）",
  "questions": [
@@ -5859,6 +5859,24 @@
    ],
    "answer": "D",
    "analysis": "第四段末：She also used her photojournalism skills from university to film interviews for WFP's social media.",
+   "origin": "2026年河南专升本公共英语真题",
+   "passage": "In late March, 22-year-old Wu Miao finished her volunteer service with the World Food Programme (WFP) in Bolivia, a country in South America.\n\n\"I've always been passionate about volunteering and want to make a positive impact,\" Wu explained. She studied the UN's structure and the WFP's mission, taught herself basic Spanish and learned about Bolivia's history, environment and culture. Her hard work paid off, and she was finally accepted into the program.\n\nAfter arriving in La Paz, Bolivia, the world's highest capital city, Wu had trouble with altitude sickness. She also found it hard to get used to the local food, so she had an upset stomach.\n\nDespite these challenges, Wu quickly adjusted to the new environment. When heavy rainfall caused landslides, she acted quickly in her role as a resource mobilization assistant with the WFP. \"I hurried to the disaster front line and helped distribute WFP relief supplies to families, ensuring they received food and other essential aid,\" she recalled. She also used her photojournalism skills from university to film interviews for WFP's social media.\n\nBesides volunteering, cultural exchange was an important part of Wu's experience in Bolivia. She shared Chinese food with local people and other volunteers, teaching them how to use chopsticks and cooking her favorite dishes. On International Volunteer Day 2024, Wu and her fellow volunteers discussed the responsibilities and challenges of their work. \"Despite coming from different countries, we are all united by the same belief: the desire to help and serve others,\" Wu said."
+  },
+  {
+   "id": "r2026-read-09",
+   "type": "reading",
+   "chapter": "阅读理解",
+   "difficulty": 2,
+   "word": "belief",
+   "stem": "The sentence \"we are all united by the same belief\" (in the last paragraph) means ___.",
+   "options": [
+    "Volunteers from different countries share a common goal.",
+    "Volunteers from different countries speak the same language.",
+    "Volunteers from different countries complete the same jobs.",
+    "Volunteers from different countries receive the same training."
+   ],
+   "answer": "A",
+   "analysis": "末段：…we are all united by the same belief: the desire to help and serve others. 各国志愿者虽然来自不同国家，但都被同一个信念联系在一起——帮助他人、服务他人，即目标一致，A 正确。B「说同一种语言」、C「做同样的工作」、D「接受同样的培训」均是望文生义。",
    "origin": "2026年河南专升本公共英语真题",
    "passage": "In late March, 22-year-old Wu Miao finished her volunteer service with the World Food Programme (WFP) in Bolivia, a country in South America.\n\n\"I've always been passionate about volunteering and want to make a positive impact,\" Wu explained. She studied the UN's structure and the WFP's mission, taught herself basic Spanish and learned about Bolivia's history, environment and culture. Her hard work paid off, and she was finally accepted into the program.\n\nAfter arriving in La Paz, Bolivia, the world's highest capital city, Wu had trouble with altitude sickness. She also found it hard to get used to the local food, so she had an upset stomach.\n\nDespite these challenges, Wu quickly adjusted to the new environment. When heavy rainfall caused landslides, she acted quickly in her role as a resource mobilization assistant with the WFP. \"I hurried to the disaster front line and helped distribute WFP relief supplies to families, ensuring they received food and other essential aid,\" she recalled. She also used her photojournalism skills from university to film interviews for WFP's social media.\n\nBesides volunteering, cultural exchange was an important part of Wu's experience in Bolivia. She shared Chinese food with local people and other volunteers, teaching them how to use chopsticks and cooking her favorite dishes. On International Volunteer Day 2024, Wu and her fellow volunteers discussed the responsibilities and challenges of their work. \"Despite coming from different countries, we are all united by the same belief: the desire to help and serve others,\" Wu said."
   },
